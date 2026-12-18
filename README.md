@@ -93,7 +93,7 @@ Também são utilizadas matrizes de confusão e relatórios de classificação p
 
 ### 5. Otimização do Limiar de Decisão
 
-Além do limiar padrão de 0,50, são investigados outros valores, incluindo o limiar de 0,30 sugerido na proposta do desafio.
+Além do limiar padrão de 0,50, são investigados outros valores.
 
 O ajuste é realizado utilizando o conjunto de validação, permitindo analisar o equilíbrio entre a identificação de fraudes e a ocorrência de falsos positivos.
 
