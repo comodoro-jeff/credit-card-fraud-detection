@@ -143,8 +143,8 @@ Os resultados numéricos e gráficos não ficam fixados no README, mas eles são
 - comparação entre Regressão Logística, Random Forest e XGBoost;
 - métricas da classe fraudulenta (Recall, Precision, F1-score, ROC-AUC e Average Precision);
 - matrizes de confusão, curvas ROC e curvas Precision-Recall;
-- análise de limiares de decisão (com seleção orientada pelo F1-score na validação);
-- importância de variáveis e explicações globais/individuais com SHAP no melhor modelo baseado em árvores (critério de Average Precision).
+- análise de limiares de decisão;
+- importância de variáveis e explicações globais/individuais com SHAP no melhor modelo baseado em árvores.
 
 
 ## Limitações
