@@ -133,9 +133,7 @@ credit-card-fraud-detection/
 ├── notebooks/
 │   └── credit_card_fraud_detection.ipynb
 │
-├── .gitignore
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ## Execução
@@ -156,62 +154,6 @@ Após abrir o notebook:
 4. Consulte as tabelas, métricas e visualizações geradas.
 
 Não é necessário realizar o download manual da base de dados.
-
-### Execução Local
-
-Para executar o projeto localmente, é necessário possuir Python e Jupyter Notebook instalados.
-
-Clone o repositório:
-
-```bash
-git clone https://github.com/comodoro-jeff/credit-card-fraud-detection.git
-```
-
-Acesse o diretório:
-
-```bash
-cd credit-card-fraud-detection
-```
-
-Crie e ative um ambiente virtual:
-
-```bash
-python -m venv .venv
-```
-
-No Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-No Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-Instale as dependências:
-
-```bash
-pip install -r requirements.txt
-```
-
-Inicie o Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-Abra o arquivo:
-
-```text
-notebooks/credit_card_fraud_detection.ipynb
-```
-
-Execute as células em ordem.
-
-A base de dados será obtida automaticamente pela URL configurada no notebook.
 
 ## Resultados
 
