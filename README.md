@@ -230,7 +230,7 @@ As métricas e visualizações são produzidas durante a execução do experimen
 
 ## Limitações
 
-Este projeto deve ser entendido como uma prova de conceito acadêmica de detecção de fraudes, não como um sistema financeiro pronto para utilização em produção.
+Este projeto deve ser entendido como uma prova de conceito de detecção de fraudes, não como um sistema financeiro pronto para utilização em produção.
 
 As variáveis `V1` a `V28` foram previamente transformadas por PCA, limitando a interpretação direta de seus significados originais.
 
@@ -238,19 +238,6 @@ Além disso, a utilização de uma divisão aleatória dos dados não representa
 
 O ajuste de limiar e as estratégias de ponderação também envolvem compromissos entre a identificação de fraudes e a quantidade de falsos positivos.
 
-## Possíveis Melhorias
-
-Entre as possibilidades de evolução do projeto estão:
-
-- experimentação com técnicas de undersampling e oversampling;
-- utilização de SMOTE para geração de observações sintéticas da classe minoritária;
-- comparação com outros algoritmos de classificação;
-- ampliação da busca de hiperparâmetros;
-- engenharia de atributos baseada no comportamento temporal das transações;
-- avaliação utilizando validação temporal;
-- investigação de técnicas adicionais de explicabilidade;
-- análise de custos associados a falsos positivos e falsos negativos;
-- desenvolvimento de mecanismos de monitoramento de mudanças no comportamento dos dados.
 
 ## Contexto do Projeto
 
