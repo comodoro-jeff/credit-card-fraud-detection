@@ -136,39 +136,16 @@ credit-card-fraud-detection/
 └── README.md
 ```
 
-## Execução
-
-O projeto foi desenvolvido e executado no Google Colab, mas também pode ser reproduzido em um ambiente Python local compatível com as dependências utilizadas.
-
-### Google Colab
-
-A maneira mais simples de executar o projeto é por meio do Google Colab.
-
-[![Abrir no Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/comodoro-jeff/credit-card-fraud-detection/blob/main/notebooks/credit_card_fraud_detection.ipynb)
-
-Após abrir o notebook:
-
-1. Execute as células em ordem, do início ao fim.
-2. Aguarde o download automático do dataset.
-3. Aguarde as etapas de treinamento e avaliação dos modelos.
-4. Consulte as tabelas, métricas e visualizações geradas.
-
-Não é necessário realizar o download manual da base de dados.
-
 ## Resultados
 
-Os resultados experimentais são apresentados diretamente no notebook, incluindo:
+Os resultados numéricos e gráficos não ficam fixados no README; eles são gerados ao executar [`notebooks/credit_card_fraud_detection.ipynb`](notebooks/credit_card_fraud_detection.ipynb), cobrindo:
 
-- comparação entre os modelos;
-- métricas de classificação da classe fraudulenta;
-- matrizes de confusão;
-- curvas ROC;
-- curvas Precision-Recall;
-- análise dos diferentes limiares de decisão;
-- importância das variáveis;
-- explicações globais e individuais utilizando SHAP.
+- comparação entre Regressão Logística, Random Forest e XGBoost;
+- métricas da classe fraudulenta (Recall, Precision, F1-score, ROC-AUC e Average Precision);
+- matrizes de confusão, curvas ROC e curvas Precision-Recall;
+- análise de limiares de decisão (com seleção orientada pelo F1-score na validação);
+- importância de variáveis e explicações globais/individuais com SHAP no melhor modelo baseado em árvores (critério de Average Precision).
 
-As métricas e visualizações são produzidas durante a execução do experimento, permitindo acompanhar o desempenho dos modelos e comparar suas características.
 
 ## Limitações
 
