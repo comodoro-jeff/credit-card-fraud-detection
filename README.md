@@ -138,7 +138,7 @@ credit-card-fraud-detection/
 
 ## Resultados
 
-Os resultados numéricos e gráficos não ficam fixados no README; eles são gerados ao executar [`notebooks/credit_card_fraud_detection.ipynb`](notebooks/credit_card_fraud_detection.ipynb), cobrindo:
+Os resultados numéricos e gráficos não ficam fixados no README, mas eles são gerados ao executar [`credit_card_fraud_detection.ipynb`](notebooks/credit_card_fraud_detection.ipynb), cobrindo:
 
 - comparação entre Regressão Logística, Random Forest e XGBoost;
 - métricas da classe fraudulenta (Recall, Precision, F1-score, ROC-AUC e Average Precision);
